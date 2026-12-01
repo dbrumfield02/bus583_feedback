@@ -1,0 +1,24 @@
+BUILD 7 INPUT GATE TEST | BEFORE
+Database module: C:\Users\Darli\Projects\BUS583_Feedback\database.py
+Code SHA-256: 372c718cfbe3539bde1ba961e6971bbf764219643a5e1abaf857e20903322bd3
+Input CSV: C:\Users\Darli\Projects\BUS583_Feedback\build7_trap.csv
+Input SHA-256: 03e00246a00cdf5a4c98a430820a18e08f5bf19d989d3deb90d319575877ebcb
+Database: isolated temporary database; the project's feedback.db was not opened.
+Gemini/API calls: 0. This test exercises feedback intake and storage only.
+
+Input IDs shown with repr() so the trailing space is visible:
+  response_id='B7_001'; batch_id='BUILD7_DUPLICATE_TEST'
+  response_id='B7_002'; batch_id='BUILD7_DUPLICATE_TEST'
+  response_id='B7_002 '; batch_id='BUILD7_DUPLICATE_TEST'
+
+Outcome: ACCEPTED
+Error: None
+Input rows: 3
+Distinct batch/response pairs after trimming outer whitespace: 2
+Rows saved: 3
+Low ratings saved: 2
+
+Stored records:
+  ('B7_001', 'BUILD7_DUPLICATE_TEST', '5', 'The employee was welcoming, and my drink was ready quickly.')
+  ('B7_002', 'BUILD7_DUPLICATE_TEST', '1', 'My order was missing a sandwich.')
+  ('B7_002 ', 'BUILD7_DUPLICATE_TEST', '1', 'My order was missing a sandwich.')

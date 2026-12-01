@@ -1,0 +1,4 @@
+response_id,batch_id,rating,feedback
+CAP001,CAPSTONE_DEMO_01,5,"The employee was welcoming, and my order was correct."
+CAP002,CAPSTONE_DEMO_01,1,"My order was missing a sandwich, and I had to return to the counter."
+CAP003,CAPSTONE_DEMO_01,,"The drink tasted good, but the pickup counter was sticky."

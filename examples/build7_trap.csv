@@ -1,0 +1,4 @@
+response_id,batch_id,rating,feedback
+B7_001,BUILD7_DUPLICATE_TEST,5,"The employee was welcoming, and my drink was ready quickly."
+B7_002,BUILD7_DUPLICATE_TEST,1,"My order was missing a sandwich."
+B7_002 ,BUILD7_DUPLICATE_TEST,1,"My order was missing a sandwich."
