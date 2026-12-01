@@ -1,0 +1,33 @@
+Cloud candidate preparation checks
+
+Python syntax, workflow YAML, example TOML, and Monday 8 AM America/New_York configuration: passed.
+No live Gemini API request or Neon connection was made.
+This environment cannot open local database server sockets; PostgreSQL integration checks await the GitHub Actions test service.
+
+test_identifiers_are_trimmed_but_comments_and_ratings_are_preserved (test_cloud_storage.InputRuleTests.test_identifiers_are_trimmed_but_comments_and_ratings_are_preserved) ... ok
+test_same_id_in_different_batches_remains_valid (test_cloud_storage.InputRuleTests.test_same_id_in_different_batches_remains_valid) ... ok
+test_same_trap_is_rejected_before_opening_a_database_connection (test_cloud_storage.InputRuleTests.test_same_trap_is_rejected_before_opening_a_database_connection) ... ok
+test_approval_requires_name_and_confirmation (test_cloud_storage.PostgreSQLStorageTests.test_approval_requires_name_and_confirmation) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_clean_import_including_missing_ratings (test_cloud_storage.PostgreSQLStorageTests.test_clean_import_including_missing_ratings) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_collision_with_saved_record_preserves_existing_data (test_cloud_storage.PostgreSQLStorageTests.test_collision_with_saved_record_preserves_existing_data) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_concurrent_imports_cannot_save_the_same_response_twice (test_cloud_storage.PostgreSQLStorageTests.test_concurrent_imports_cannot_save_the_same_response_twice) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_duplicate_whitespace_import_saves_zero_rows (test_cloud_storage.PostgreSQLStorageTests.test_duplicate_whitespace_import_saves_zero_rows) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_imported_approval_metadata_cannot_approve_a_new_draft (test_cloud_storage.PostgreSQLStorageTests.test_imported_approval_metadata_cannot_approve_a_new_draft) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_legacy_whitespace_is_detected_without_rewriting_history (test_cloud_storage.PostgreSQLStorageTests.test_legacy_whitespace_is_detected_without_rewriting_history) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_manual_rejection_records_a_decision (test_cloud_storage.PostgreSQLStorageTests.test_manual_rejection_records_a_decision) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_original_actual_gemini_example_restores_as_pending (test_cloud_storage.PostgreSQLStorageTests.test_original_actual_gemini_example_restores_as_pending) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_runner_check_only_makes_no_ai_call (test_cloud_storage.PostgreSQLStorageTests.test_runner_check_only_makes_no_ai_call) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_runner_failure_does_not_save_a_draft (test_cloud_storage.PostgreSQLStorageTests.test_runner_failure_does_not_save_a_draft) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_runner_saves_pending_draft_and_skips_an_existing_report (test_cloud_storage.PostgreSQLStorageTests.test_runner_saves_pending_draft_and_skips_an_existing_report) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_scheduler_duplicate_save_is_skipped (test_cloud_storage.PostgreSQLStorageTests.test_scheduler_duplicate_save_is_skipped) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_source_change_prevents_approval (test_cloud_storage.PostgreSQLStorageTests.test_source_change_prevents_approval) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_source_change_prevents_stale_draft_save (test_cloud_storage.PostgreSQLStorageTests.test_source_change_prevents_stale_draft_save) ... skipped 'A disposable local PostgreSQL test database is required.'
+test_altered_quote_is_rejected (test_cloud_storage.SourceValidationTests.test_altered_quote_is_rejected) ... ok
+test_missing_response_is_rejected (test_cloud_storage.SourceValidationTests.test_missing_response_is_rejected) ... ok
+test_original_saved_gemini_output_passes_source_checks (test_cloud_storage.SourceValidationTests.test_original_saved_gemini_output_passes_source_checks) ... ok
+test_string_instead_of_boolean_is_rejected (test_cloud_storage.SourceValidationTests.test_string_instead_of_boolean_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.920s
+
+OK (skipped=15)

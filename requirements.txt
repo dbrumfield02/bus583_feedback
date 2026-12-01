@@ -1,0 +1,5 @@
+streamlit==1.67.0
+pandas==2.3.3
+google-genai==1.75.0
+pydantic==2.14.4
+psycopg[binary]==3.3.9

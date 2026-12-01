@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.bak
+logs/
