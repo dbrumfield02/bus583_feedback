@@ -46,4 +46,18 @@ The preparation environment passed seven checks for ID normalization and AI outp
 
 The selected hosting setup uses free plans within their usage limits. Gemini continues using the existing account and key. API quotas, free-service hibernation, scheduling delays, and resource limits remain operational constraints. Measured time savings and financial ROI are unverified.
 
-ChatGPT assisted with code development, deployment preparation, testing, debugging, and documentation. The student performed the documented Windows tests and remains responsible for checking the live build and defending the project decisions.
+## Development Contributions and AI Usage
+
+This project was developed through a combination of independent coding, hands-on technical implementation, and AI-assisted development.
+
+My contributions included:
+
+* Defining the project scope, system requirements, and application workflow.
+* Independently writing portions of the application’s code.
+* Configuring the development environment and installing required dependencies.
+* Configuring Streamlit to run the application.
+* Integrating the Gemini API to analyze customer feedback and generate structured summaries.
+* Configuring PostgreSQL and establishing database connectivity.
+* Implementing automated reporting workflows and human approval controls.
+* Integrating system components, testing functionality, and resolving technical issues.
+* AI was used as a supplementary development tool to assist with debugging, troubleshooting, code generation, and the implementation of more complex functionality. While AI provided technical guidance and coding assistance, I remained responsible for the hands-on implementation, system configuration, design decisions, and functional testing of the application.
